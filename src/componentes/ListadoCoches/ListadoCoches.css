@@ -1,0 +1,13 @@
+table{
+    background-color: #8b8b8b;
+    border-style:  none;
+    padding: 5px;
+}
+th,th{
+    background-color: #f7f7f7;
+    border-width: 0px;
+    width: 320px;
+    padding: 5px;
+    color: rebeccapurple;
+    text-align: center;
+}
